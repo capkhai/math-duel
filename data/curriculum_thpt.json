@@ -1,0 +1,464 @@
+{
+  "version": "CT-GDPT-2018-Toan-THPT-v3",
+  "reference": "Chuong trinh GDPT 2018 mon Toan lop 10, 11, 12 & Cau truc de thi tot nghiep THPT tu nam 2025 (QD 764/QD-BGDDT): de thi gom chu yeu noi dung lop 12 va mot phan lop 10, 11.",
+  "question_formats": {
+    "trac_nghiem": "Phan I: Trac nghiem nhieu phuong an lua chon (4 phuong an A, B, C, D)",
+    "dung_sai": "Phan II: Trac nghiem dung sai (4 menh de a, b, c, d)",
+    "tra_loi_ngan": "Phan III: Trac nghiem tra loi ngan (ket qua la so)"
+  },
+  "levels": {
+    "NB": {
+      "name": "Nhan biet",
+      "elo_min": 800,
+      "elo_max": 1100,
+      "elo_default": 950,
+      "criteria": "Nhan dien truc tiep cong thuc, dinh nghia, tinh chat co ban; tinh toan 1 buoc."
+    },
+    "TH": {
+      "name": "Thong hieu",
+      "elo_min": 1100,
+      "elo_max": 1400,
+      "elo_default": 1250,
+      "criteria": "Hieu ban chat, bien doi 2-3 buoc, giai bai toan chuan muc quen thuoc."
+    },
+    "VD": {
+      "name": "Van dung",
+      "elo_min": 1400,
+      "elo_max": 1700,
+      "elo_default": 1550,
+      "criteria": "Ket hop nhieu kien thuc, bai toan co tham so hoac mo hinh hoa thuc te muc kha."
+    },
+    "VDC": {
+      "name": "Van dung cao",
+      "elo_min": 1700,
+      "elo_max": 2000,
+      "elo_default": 1850,
+      "criteria": "Bai toan tong hop phuc tap, toi uu hoa thuc te nang cao, danh gia bat dang thuc hoac bien luan nhieu tang."
+    }
+  },
+  "topics": [
+    {
+      "code": "HAM_SO",
+      "name": "Dao ham va ung dung dao ham de khao sat ham so",
+      "keywords": [
+        "đạo hàm",
+        "đồng biến",
+        "nghịch biến",
+        "cực trị",
+        "cực đại",
+        "cực tiểu",
+        "giá trị lớn nhất",
+        "giá trị nhỏ nhất",
+        "gtln",
+        "gtnn",
+        "tiệm cận",
+        "đồ thị hàm số",
+        "bảng biến thiên",
+        "khảo sát hàm số",
+        "quy tắc tính đạo hàm",
+        "tiếp tuyến",
+        "đạo hàm cấp hai"
+      ],
+      "subtopics": [
+        "Tinh don dieu va cuc tri cua ham so",
+        "Gia tri lon nhat va gia tri nho nhat cua ham so",
+        "Duong tiem can (ngang, dung, xien) cua do thi ham so",
+        "Khao sat su bien thien va ve do thi mot so ham so co ban",
+        "Ung dung dao ham giai quyet bai toan thuc te",
+        "Dinh nghia, quy tac tinh dao ham, dao ham cap hai, tiep tuyen (lop 11)"
+      ],
+      "grades": [
+        11,
+        12
+      ]
+    },
+    {
+      "code": "VECTO_OXYZ",
+      "name": "Vecto trong khong gian (ca khong dung toa do) va he truc toa do Oxyz",
+      "keywords": [
+        "oxyz",
+        "tọa độ",
+        "vectơ",
+        "vecto",
+        "mặt phẳng",
+        "đường thẳng",
+        "mặt cầu",
+        "pháp tuyến",
+        "chỉ phương",
+        "tích vô hướng",
+        "tích có hướng",
+        "khoảng cách trong không gian",
+        "góc giữa hai đường thẳng",
+        "góc giữa đường thẳng và mặt phẳng",
+        "vectơ trong không gian",
+        "hình lăng trụ",
+        "đẳng thức vectơ",
+        "→"
+      ],
+      "subtopics": [
+        "Vecto trong khong gian va cac phep toan (khong dung toa do, vd tren hinh lang tru, hinh hop)",
+        "Vecto va cac phep toan vecto trong khong gian",
+        "Toa do diem, toa do vecto va bieu thuc toa do cac phep toan",
+        "Phuong trinh mat phang trong khong gian Oxyz",
+        "Phuong trinh duong thang trong khong gian Oxyz",
+        "Phuong trinh mat cau, goc va khoang cach trong Oxyz"
+      ],
+      "grades": [
+        12
+      ]
+    },
+    {
+      "code": "THONG_KE",
+      "name": "Thong ke (so dac trung cua mau so lieu, mau ghep nhom)",
+      "keywords": [
+        "mẫu số liệu ghép nhóm",
+        "khoảng biến thiên",
+        "khoảng tứ phân vị",
+        "tứ phân vị",
+        "phương sai",
+        "độ lệch chuẩn",
+        "tần số",
+        "nhóm chứa",
+        "trung vị",
+        "mốt",
+        "số trung bình",
+        "khoảng biến thiên",
+        "số liệu"
+      ],
+      "subtopics": [
+        "So dac trung cua mau so lieu khong ghep nhom (lop 10)",
+        "So dac trung do xu the trung tam cua mau ghep nhom (lop 11)",
+        "Khoang bien thien va khoang tu phan vi cua mau so lieu ghep nhom",
+        "Phuong sai va do lech chuan cua mau so lieu ghep nhom"
+      ],
+      "grades": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "code": "NGUYEN_HAM_TICH_PHAN",
+      "name": "Nguyen ham va Tich phan",
+      "keywords": [
+        "nguyên hàm",
+        "tích phân",
+        "diện tích hình phẳng",
+        "thể tích khối tròn xoay",
+        "∫",
+        "dx",
+        "f(x)dx",
+        "vận tốc",
+        "quãng đường"
+      ],
+      "subtopics": [
+        "Nguyen ham va bang nguyen ham co ban",
+        "Tich phan xac dinh va tinh chat",
+        "Ung dung tich phan tinh dien tich hinh phang",
+        "Ung dung tich phan tinh the tich khoi tron xoay va bai toan vat ly/thuc te"
+      ],
+      "grades": [
+        12
+      ]
+    },
+    {
+      "code": "XAC_SUAT",
+      "name": "Xac suat (co dien, quy tac cong/nhan, co dieu kien, Bayes)",
+      "keywords": [
+        "xác suất",
+        "có điều kiện",
+        "bayes",
+        "biến cố",
+        "toàn phần",
+        "p(a|b)",
+        "p(b|a)",
+        "độc lập",
+        "ngẫu nhiên",
+        "rút ngẫu nhiên",
+        "xác suất cổ điển",
+        "biến cố hợp",
+        "biến cố giao",
+        "quy tắc cộng xác suất",
+        "quy tắc nhân xác suất",
+        "xúc xắc",
+        "đồng xu"
+      ],
+      "subtopics": [
+        "Xac suat co dien (lop 10)",
+        "Bien co hop, giao, doc lap; quy tac cong va nhan xac suat (lop 11)",
+        "Xac suat co dieu kien P(A|B)",
+        "Cong thuc nhan xac suat",
+        "Cong thuc xac suat toan phan",
+        "Cong thuc Bayes"
+      ],
+      "grades": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "code": "HINH_KHONG_GIAN_CO_DIEN",
+      "name": "Hinh hoc khong gian tong hop (the tich, goc, khoang cach)",
+      "keywords": [
+        "hình chóp",
+        "lăng trụ",
+        "tứ diện",
+        "thể tích khối chóp",
+        "thể tích lăng trụ",
+        "khoảng cách từ điểm đến mặt phẳng",
+        "góc nhị diện",
+        "vuông góc với đáy",
+        "hình hộp",
+        "hình lập phương",
+        "quan hệ song song",
+        "quan hệ vuông góc",
+        "song song với mặt phẳng",
+        "phép chiếu song song"
+      ],
+      "subtopics": [
+        "Quan he song song, quan he vuong goc trong khong gian (lop 11)",
+        "Goc va goc nhi dien trong khong gian",
+        "Khoang cach trong khong gian",
+        "The tich khoi chop, khoi lang tru, khoi da dien"
+      ],
+      "grades": [
+        11,
+        12
+      ]
+    },
+    {
+      "code": "LUONG_GIAC",
+      "grades": [
+        11
+      ],
+      "name": "Ham so luong giac va phuong trinh luong giac",
+      "keywords": [
+        "sin",
+        "cos",
+        "tan",
+        "cot",
+        "lượng giác",
+        "radian",
+        "góc lượng giác",
+        "phương trình lượng giác"
+      ],
+      "subtopics": [
+        "Goc luong giac, gia tri luong giac",
+        "Cong thuc luong giac",
+        "Ham so luong giac",
+        "Phuong trinh luong giac co ban"
+      ]
+    },
+    {
+      "code": "DAY_SO_CAP_SO",
+      "grades": [
+        11
+      ],
+      "name": "Day so, cap so cong, cap so nhan",
+      "keywords": [
+        "dãy số",
+        "cấp số cộng",
+        "cấp số nhân",
+        "công sai",
+        "công bội",
+        "số hạng",
+        "u_n",
+        "tổng n số hạng"
+      ],
+      "subtopics": [
+        "Day so",
+        "Cap so cong",
+        "Cap so nhan"
+      ]
+    },
+    {
+      "code": "MU_LOGARIT",
+      "grades": [
+        11
+      ],
+      "name": "Ham so mu va ham so logarit",
+      "keywords": [
+        "lôgarit",
+        "logarit",
+        "log",
+        "hàm số mũ",
+        "lũy thừa",
+        "phương trình mũ",
+        "bất phương trình mũ",
+        "ln",
+        "e^x",
+        "lãi kép"
+      ],
+      "subtopics": [
+        "Luy thua, logarit",
+        "Ham so mu, ham so logarit",
+        "Phuong trinh, bat phuong trinh mu va logarit"
+      ]
+    },
+    {
+      "code": "GIOI_HAN_LIEN_TUC",
+      "grades": [
+        11
+      ],
+      "name": "Gioi han va ham so lien tuc",
+      "keywords": [
+        "giới hạn",
+        "lim",
+        "xét tính liên tục",
+        "liên tục tại điểm",
+        "liên tục tại x",
+        "dãy số có giới hạn",
+        "vô cực"
+      ],
+      "subtopics": [
+        "Gioi han cua day so",
+        "Gioi han cua ham so",
+        "Ham so lien tuc"
+      ]
+    },
+    {
+      "code": "HAM_SO_BAC_HAI_BPT",
+      "grades": [
+        10
+      ],
+      "name": "Ham so bac hai, dau tam thuc bac hai, bat phuong trinh bac hai",
+      "keywords": [
+        "hàm số bậc hai",
+        "parabol",
+        "tam thức bậc hai",
+        "bất phương trình bậc hai",
+        "đỉnh của parabol",
+        "trục đối xứng"
+      ],
+      "subtopics": [
+        "Ham so bac hai va do thi",
+        "Dau cua tam thuc bac hai",
+        "Bat phuong trinh bac hai mot an"
+      ]
+    },
+    {
+      "code": "TO_HOP",
+      "grades": [
+        10
+      ],
+      "name": "Dai so to hop",
+      "keywords": [
+        "hoán vị",
+        "chỉnh hợp",
+        "tổ hợp",
+        "quy tắc cộng",
+        "quy tắc nhân",
+        "nhị thức newton",
+        "bao nhiêu cách",
+        "có bao nhiêu số"
+      ],
+      "subtopics": [
+        "Quy tac cong, quy tac nhan",
+        "Hoan vi, chinh hop, to hop",
+        "Nhi thuc Newton"
+      ]
+    },
+    {
+      "code": "HINH_HOC_OXY",
+      "grades": [
+        10
+      ],
+      "name": "Phuong phap toa do trong mat phang Oxy",
+      "keywords": [
+        "oxy",
+        "mặt phẳng tọa độ",
+        "đường tròn",
+        "elip",
+        "hypebol",
+        "parabol (p)",
+        "phương trình đường thẳng trong mặt phẳng",
+        "ba đường conic"
+      ],
+      "subtopics": [
+        "Toa do vecto trong mat phang",
+        "Duong thang trong mat phang toa do",
+        "Duong tron",
+        "Ba duong conic"
+      ]
+    },
+    {
+      "code": "VECTO_HE_THUC_LUONG",
+      "grades": [
+        10
+      ],
+      "name": "Vecto trong mat phang va he thuc luong trong tam giac",
+      "keywords": [
+        "định lí côsin",
+        "định lí sin",
+        "hệ thức lượng",
+        "giải tam giác",
+        "diện tích tam giác",
+        "tích vô hướng của hai vectơ",
+        "tổng của hai vectơ"
+      ],
+      "subtopics": [
+        "He thuc luong trong tam giac",
+        "Vecto va cac phep toan trong mat phang",
+        "Tich vo huong cua hai vecto"
+      ]
+    },
+    {
+      "code": "MENH_DE_TAP_HOP",
+      "grades": [
+        10
+      ],
+      "name": "Menh de va tap hop",
+      "keywords": [
+        "mệnh đề",
+        "tập hợp",
+        "tập con",
+        "giao của hai tập hợp",
+        "hợp của hai tập hợp",
+        "phần bù"
+      ],
+      "subtopics": [
+        "Menh de",
+        "Tap hop va cac phep toan tren tap hop"
+      ]
+    },
+    {
+      "code": "BPT_BAC_NHAT_HAI_AN",
+      "grades": [
+        10
+      ],
+      "name": "Bat phuong trinh va he bat phuong trinh bac nhat hai an (bai toan toi uu thuc te)",
+      "keywords": [
+        "bất phương trình bậc nhất hai ẩn",
+        "hệ bất phương trình bậc nhất hai ẩn",
+        "miền nghiệm",
+        "lợi nhuận lớn nhất",
+        "chi phí nhỏ nhất",
+        "sản xuất hai loại"
+      ],
+      "subtopics": [
+        "Bat phuong trinh bac nhat hai an",
+        "He bat phuong trinh bac nhat hai an",
+        "Bai toan toi uu (quy hoach tuyen tinh)"
+      ]
+    }
+  ],
+  "out_of_scope_hints": [
+    "vật lý",
+    "điện xoay chiều",
+    "con lắc lò xo",
+    "hóa học",
+    "mol",
+    "phản ứng hóa học",
+    "tiếng anh",
+    "ngữ văn",
+    "lịch sử",
+    "địa lý",
+    "sinh học",
+    "toán lớp 9",
+    "hệ phương trình bậc nhất hai ẩn lớp 9",
+    "công thức nấu ăn",
+    "lập trình python"
+  ],
+  "confidence_threshold": 0.7
+}

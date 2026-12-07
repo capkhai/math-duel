@@ -1,0 +1,48 @@
+{
+  "_ghi_chu": "Chi phí AI phát sinh khi NẠP câu vào ngân hàng (tách đề + kiểm duyệt từng câu), không phát sinh theo trận đấu của học sinh. Người dùng ở đây là người nạp đề; 1 phiên = kiểm duyệt 1 câu qua agent.answer(). Chi phí bước tách đề (1 lần gọi / đề) không nằm trong mô phỏng này. Giá: USD / 1 triệu token.",
+  "sessions": 50,
+  "seed": 42,
+  "users": {
+    "low": 50,
+    "base": 300,
+    "high": 2000,
+    "source": "(tự ước tính) chưa có số người nạp đề thật. Cơ sở: 300 giáo viên / cộng tác viên nạp đề trong năm đầu; thấp: 50 (thử nghiệm 1–2 trường); cao: 2.000 (mở cho cộng đồng nạp đề)."
+  },
+  "personas": [
+    {
+      "name": "giao_vien_it",
+      "share": 0.6,
+      "uses_per_month": 110,
+      "turns_per_session": 1,
+      "source": "(tự ước tính) giáo viên nạp ~5 đề / tháng"
+    },
+    {
+      "name": "giao_vien_vua",
+      "share": 0.3,
+      "uses_per_month": 440,
+      "turns_per_session": 1,
+      "source": "(tự ước tính) giáo viên chủ nhiệm ôn thi nạp ~20 đề / tháng"
+    },
+    {
+      "name": "cong_tac_vien_nhieu",
+      "share": 0.1,
+      "uses_per_month": 1100,
+      "turns_per_session": 1,
+      "source": "(tự ước tính) cộng tác viên / trung tâm số hoá ~50 đề / tháng"
+    }
+  ],
+  "prices": [
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "input": 0.1,
+      "output": 0.5,
+      "source": "Claude Haiku 5.5 · https://platform.claude.com/docs/en/about-claude/pricing · xem 25/11/2026 (prompt ≤100K token)"
+    },
+    {
+      "model": "claude-sonnet-5.5",
+      "input": 2.0,
+      "output": 10.0,
+      "source": "Claude Sonnet 5.5 · https://platform.claude.com/docs/en/about-claude/pricing · xem 25/11/2026"
+    }
+  ]
+}

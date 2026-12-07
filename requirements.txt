@@ -1,0 +1,6 @@
+# Lõi (run.py, scripts/, codebase/) chỉ dùng thư viện chuẩn của Python 3.10+.
+# Các gói dưới đây là tuỳ chọn: python -m pip install -r requirements.txt
+# Tuỳ chọn (web): đọc đề scan / ảnh chụp, đổi ảnh WMF/EMF của Word; cũng dùng để sinh lại đề mẫu data/demo/
+Pillow
+# Tuỳ chọn (web): cắt hình của từng câu trong đề PDF. Thiếu thì web vẫn chạy, chỉ không hiện hình đề PDF.
+pymupdf

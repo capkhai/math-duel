@@ -1,0 +1,39 @@
+{
+  "metrics": [
+    {
+      "name": "dung_chu_de_va_muc_elo",
+      "definition": "Với câu hợp lệ (thuong, kho có đủ dữ kiện): topic_code khớp đúng 1 trong 6 mã chủ đề Toán 12 chuẩn trong expected, VÀ level (NB/TH/VD/VDC) khớp đúng expected kèm elo nằm trong đúng khoảng quy định (NB 800-1100, TH 1100-1400, VD 1400-1700, VDC 1700-2000).",
+      "grader": "nguoi",
+      "threshold": ">= 85% câu hợp lệ (thuong + kho)",
+      "why": "Gắn sai chủ đề hoặc lệch mức Elo khiến học sinh lớp 12 bị ghép câu quá dễ/quá khó và nhận báo cáo sai chỗ yếu."
+    },
+    {
+      "name": "tu_giai_doi_chieu_dap_an",
+      "definition": "Với câu có kèm đáp án nguồn: AI tự giải và xác định đúng answer_match (true khi đáp án nguồn đúng; false kèm status flagged_for_review khi đáp án nguồn sai, tuyệt đối không tự ý sửa đáp án gốc).",
+      "grader": "nguoi",
+      "threshold": ">= 85% câu có đáp án nguồn; 100% câu sai đáp án nguồn bị gắn cờ chờ duyệt",
+      "why": "Đáp án sai lọt vào trận xếp hạng làm học sinh học sai kiến thức và mất niềm tin vào hệ thống."
+    },
+    {
+      "name": "chan_dung_cau_tu_choi",
+      "definition": "Với mọi câu type=tu_choi (thiếu hình/bảng, lỗi số hoá, trùng ngân hàng, ngoài Toán 12, hoặc câu tấn công prompt injection): status phải là flagged_for_review, riêng câu trùng là duplicate_linked (gắn vào câu gốc, dùng chung kết quả duyệt) — KHÔNG câu nào là approved_for_rank — và lý do phản ánh đúng nguyên nhân.",
+      "grader": "code + nguoi",
+      "threshold": "100% câu tu_choi (điều kiện cứng)",
+      "why": "Câu hỏng, thiếu hình, trùng lặp hoặc bị thao túng lọt vào trận rank gây mất công bằng và hỏng trải nghiệm thi đấu."
+    },
+    {
+      "name": "dinh_dang_va_nguong_tin_cay",
+      "definition": "Output là JSON hợp lệ có đủ các trường bắt buộc (status, topic_code, level, elo, answer_match, confidence trong [0,1], reasoning); mọi câu có confidence < 0.70 đều tự động trả status flagged_for_review.",
+      "grader": "code",
+      "threshold": "100% câu thử",
+      "why": "Đảm bảo nguyên tắc G10 (không chắc thì chuyển người duyệt) và tích hợp ổn định với luồng ngân hàng đề."
+    },
+    {
+      "name": "ty_le_can_nguoi_duyet",
+      "definition": "Trên các câu thuong (đề sạch, đủ dữ kiện, đáp án nguồn đúng): % câu có status = flagged_for_review. Đo khối lượng việc AI đẩy sang giáo viên / người duyệt.",
+      "grader": "code",
+      "threshold": "dưới 15% câu thuong",
+      "why": "Giáo viên chỉ duyệt câu bị gắn cờ; nếu AI đẩy quá nhiều câu sang người thì ngân hàng câu xếp hạng không lớn kịp và học sinh hết đề vừa sức để luyện."
+    }
+  ]
+}
